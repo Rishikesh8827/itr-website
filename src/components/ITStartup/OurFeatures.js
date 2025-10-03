@@ -11,8 +11,7 @@ const OurFeatures = () => {
             <h2>Our Features</h2>
             <div className="bar"></div>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              Explore our features built to ensure reliability, innovation, and performance, helping businesses achieve long-term success.
             </p>
           </div>
 
@@ -29,11 +28,10 @@ const OurFeatures = () => {
                   <Icon.Settings />
                 </div>
                 <h3>
-                  <Link to="/feature-details">Incredible Infrastructure</Link>
+                  <Link to="/feature-details">Experienced Team</Link>
                 </h3>
                 <p>
-                  Lorem ipsum dolor amet, adipiscing, sed do eiusmod tempor
-                  incididunt ut labore dolore magna aliqua.
+                  Our team brings proven expertise, delivering innovative and reliable IT solutions tailored to business needs across diverse industries.
                 </p>
               </div>
             </div>
@@ -50,11 +48,10 @@ const OurFeatures = () => {
                   <Icon.Mail />
                 </div>
                 <h3>
-                  <Link to="/feature-details">Email Notifications</Link>
+                  <Link to="/feature-details">End-to-End Solutions</Link>
                 </h3>
                 <p>
-                  Lorem ipsum dolor amet, adipiscing, sed do eiusmod tempor
-                  incididunt ut labore dolore magna aliqua.
+                  We provide consulting, development, deployment, and support, delivering complete technology solutions that drive sustainable business growth.
                 </p>
               </div>
             </div>
@@ -71,11 +68,10 @@ const OurFeatures = () => {
                   <Icon.Grid />
                 </div>
                 <h3>
-                  <Link to="/feature-details">Simple Dashboard</Link>
+                  <Link to="/feature-details">Scalable & Secure Systems</Link>
                 </h3>
                 <p>
-                  Lorem ipsum dolor amet, adipiscing, sed do eiusmod tempor
-                  incididunt ut labore dolore magna aliqua.
+                  We build future-ready solutions with enterprise-grade security, ensuring seamless scalability and reliable business performance.
                 </p>
               </div>
             </div>
@@ -92,11 +88,10 @@ const OurFeatures = () => {
                   <Icon.Info />
                 </div>
                 <h3>
-                  <Link to="/feature-details">Information Retrieval</Link>
+                  <Link to="/feature-details">Modern Tech Stack</Link>
                 </h3>
                 <p>
-                  Lorem ipsum dolor amet, adipiscing, sed do eiusmod tempor
-                  incididunt ut labore dolore magna aliqua.
+                  Using the latest technologies like AI, Cloud, and Blockchain, we create innovative solutions tailored to evolving business needs.
                 </p>
               </div>
             </div>
@@ -113,11 +108,10 @@ const OurFeatures = () => {
                   <Icon.Box />
                 </div>
                 <h3>
-                  <Link to="/feature-details">Drag & Drop Functionality</Link>
+                  <Link to="/feature-details">Flexible Engagement</Link>
                 </h3>
                 <p>
-                  Lorem ipsum dolor amet, adipiscing, sed do eiusmod tempor
-                  incididunt ut labore dolore magna aliqua.
+                  Our flexible models include fixed price, time & material, or dedicated teams, giving clients control, clarity, and transparency.
                 </p>
               </div>
             </div>
@@ -134,11 +128,10 @@ const OurFeatures = () => {
                   <Icon.Bell />
                 </div>
                 <h3>
-                  <Link to="/feature-details">Deadline Reminders</Link>
+                  <Link to="/feature-details">Global Clientele</Link>
                 </h3>
                 <p>
-                  Lorem ipsum dolor amet, adipiscing, sed do eiusmod tempor
-                  incididunt ut labore dolore magna aliqua.
+                  Trusted by organizations across USA, Europe, and Asia, we deliver world-class IT solutions with measurable business impact.
                 </p>
               </div>
             </div>

@@ -121,8 +121,7 @@ class Feedback extends React.Component {
             <h2>What users Saying</h2>
             <div className="bar"></div>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+             See what our clients say about working with us, from successful projects to lasting partnerships and trusted results.
             </p>
           </div>
 

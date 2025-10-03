@@ -1,14 +1,14 @@
-import React from "react"
-import { Link } from "gatsby"
-import * as Icon from "react-feather"
+import React from "react";
+import { Link } from "gatsby";
+import * as Icon from "react-feather";
 
-import Logo from "../../images/logo.png"
-import MapImg from "../../images/map.png"
-import Shape1 from "../../images/shape1.png"
-import Shape2 from "../../images/shape2.svg"
+import Logo from "../../images/logo.png";
+import MapImg from "../../images/map.png";
+import Shape1 from "../../images/shape1.png";
+import Shape2 from "../../images/shape2.svg";
 
 const Footer = () => {
-  const currentYear = new Date().getFullYear()
+  const currentYear = new Date().getFullYear();
   return (
     <>
       <footer className="footer-area bg-f7fafd">
@@ -28,10 +28,10 @@ const Footer = () => {
                   </Link>
                 </div>
                 <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  Ut enim ad minim veniam, quis nostrud exercitation ullamco
-                  laboris nisi.
+                  At ITR Consulting, we deliver innovative IT solutions, from
+                  custom software to app development. Our Arlington Heights team
+                  blends creativity and expertise to transform ideas into
+                  reality.
                 </p>
               </div>
             </div>
@@ -56,11 +56,14 @@ const Footer = () => {
                     <Link to="/features">Features</Link>
                   </li>
                   <li>
+                    <Link to="/privacy-policy">Privacy Policy</Link>
+                  </li>
+                  {/* <li>
                     <Link to="/pricing">Our Pricing</Link>
                   </li>
                   <li>
                     <Link to="/blog-1">Latest News</Link>
-                  </li>
+                  </li> */}
                 </ul>
               </div>
             </div>
@@ -78,9 +81,7 @@ const Footer = () => {
                   <li>
                     <Link to="/faq">FAQ's</Link>
                   </li>
-                  <li>
-                    <Link to="/privacy-policy">Privacy Policy</Link>
-                  </li>
+                  
                   <li>
                     <Link to="/term-condition">Terms & Condition</Link>
                   </li>
@@ -107,22 +108,22 @@ const Footer = () => {
                 <ul className="footer-contact-info">
                   <li>
                     <Icon.MapPin />
-                    27 Division St, New York, <br /> NY 10002, USA
+                    19 E 20th Street, Lombard, <br /> IL 60148, United States, Illinois
                   </li>
                   <li>
                     <Icon.Mail />
-                    Email: <a href="mailto:spet@gmail.com">spet@gmail.com</a>
+                    Email: <a href="mailto:spet@gmail.com">Sales@itrtechsystems.com</a>
                   </li>
                   <li>
                     <Icon.PhoneCall />
-                    Phone: <a href="tel:321984754">+ (321) 984 754</a>
+                    Phone: <a href="tel:+15022765530">+1 (502) 276-5530</a>
                   </li>
                 </ul>
 
                 <ul className="social-links">
                   <li>
                     <a
-                      href="https://www.facebook.com"
+                      href="https://www.facebook.com/ITRConsulting/"
                       className="facebook"
                       target="_blank"
                       rel="noreferrer"
@@ -152,7 +153,7 @@ const Footer = () => {
                   </li>
                   <li>
                     <a
-                      href="https://www.linkedin.com"
+                      href="https://www.linkedin.com/company/itrconsulting/posts/?feedView=all"
                       className="linkedin"
                       target="_blank"
                       rel="noreferrer"
@@ -167,13 +168,13 @@ const Footer = () => {
             <div className="col-lg-12 col-md-12">
               <div className="copyright-area">
                 <p>
-                  Copyright &copy; {currentYear} Spet. All rights reserved by{" "}
+                  Copyright &copy; {currentYear} All Rights Reserved | Designed and Maintained by {" "}
                   <a
-                    href="https://envytheme.com"
+                    href="/"
                     target="_blank"
                     rel="noreferrer"
                   >
-                    EnvyTheme
+                    ITR Consulting
                   </a>
                 </p>
               </div>
@@ -192,7 +193,7 @@ const Footer = () => {
         </div>
       </footer>
     </>
-  )
-}
+  );
+};
 
-export default Footer
+export default Footer;

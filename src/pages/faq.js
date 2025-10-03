@@ -1,16 +1,16 @@
-import React from "react"
-import Layout from "../components/_App/layout"
-import Seo from "../components/_App/seo"
-import Navbar from "../components/_App/Navbar"
-import Footer from "../components/_App/Footer"
-import PageBanner from "../components/Common/PageBanner"
+import React from "react";
+import Layout from "../components/_App/layout";
+import Seo from "../components/_App/seo";
+import Navbar from "../components/_App/Navbar";
+import Footer from "../components/_App/Footer";
+import PageBanner from "../components/Common/PageBanner";
 import {
   Accordion,
   AccordionItem,
   AccordionItemHeading,
   AccordionItemPanel,
   AccordionItemButton,
-} from "react-accessible-accordion"
+} from "react-accessible-accordion";
 
 const FAQPage = () => (
   <Layout>
@@ -25,17 +25,16 @@ const FAQPage = () => (
             <AccordionItem uuid="a">
               <AccordionItemHeading>
                 <AccordionItemButton>
-                  <span>How do permissions work in Google Play Instant?</span>
+                  <span>What industries does ITR Consulting serve?</span>
                 </AccordionItemButton>
               </AccordionItemHeading>
               <AccordionItemPanel>
                 <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor
-                  sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. incididunt ut
-                  labore et dolore magna aliqua.
+                  We provide IT solutions for a wide range of industries
+                  including financial services, insurance, healthcare,
+                  manufacturing, retail, and transportation. Each solution is
+                  tailored to industry-specific compliance requirements,
+                  workflows, and operational challenges.
                 </p>
               </AccordionItemPanel>
             </AccordionItem>
@@ -43,17 +42,16 @@ const FAQPage = () => (
             <AccordionItem uuid="b">
               <AccordionItemHeading>
                 <AccordionItemButton>
-                  <span>Is Smart Lock required for instant apps?</span>
+                  <span>How do your managed IT services work?</span>
                 </AccordionItemButton>
               </AccordionItemHeading>
               <AccordionItemPanel>
                 <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor
-                  sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. incididunt ut
-                  labore et dolore magna aliqua.
+                  Our managed IT services cover end-to-end monitoring, proactive
+                  maintenance, security updates, and 24/7 support. This means we
+                  keep your systems running smoothly, minimize downtime, and
+                  address issues before they disrupt your operations—all at a
+                  predictable monthly cost.
                 </p>
               </AccordionItemPanel>
             </AccordionItem>
@@ -62,18 +60,17 @@ const FAQPage = () => (
               <AccordionItemHeading>
                 <AccordionItemButton>
                   <span>
-                    Can I have multiple activities in a single feature?
+                    Do you build custom software or only work with existing
+                    systems?
                   </span>
                 </AccordionItemButton>
               </AccordionItemHeading>
               <AccordionItemPanel>
                 <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor
-                  sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. incididunt ut
-                  labore et dolore magna aliqua.
+                  We do both. Our team develops custom software tailored to your
+                  unique business workflows and also integrates with existing
+                  platforms like QuickBooks, ERP systems, EHR solutions, and POS
+                  systems. This ensures a seamless fit with your operations.
                 </p>
               </AccordionItemPanel>
             </AccordionItem>
@@ -81,17 +78,19 @@ const FAQPage = () => (
             <AccordionItem uuid="d">
               <AccordionItemHeading>
                 <AccordionItemButton>
-                  <span>Can I share resources between features?</span>
+                  <span>
+                    How does ITR Consulting handle data security and compliance?
+                  </span>
                 </AccordionItemButton>
               </AccordionItemHeading>
               <AccordionItemPanel>
                 <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor
-                  sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. incididunt ut
-                  labore et dolore magna aliqua.
+                  Data security is a top priority. We implement advanced
+                  cybersecurity protocols such as encryption, firewalls,
+                  intrusion detection, and regular audits. We also align our
+                  solutions with industry regulations like HIPAA, PCI DSS, SOC
+                  2, and GDPR to keep your data safe and your business
+                  compliant.
                 </p>
               </AccordionItemPanel>
             </AccordionItem>
@@ -99,17 +98,16 @@ const FAQPage = () => (
             <AccordionItem uuid="e">
               <AccordionItemHeading>
                 <AccordionItemButton>
-                  <span>Is multidex supported for instant apps?</span>
+                  <span>Can you help us migrate to the cloud?</span>
                 </AccordionItemButton>
               </AccordionItemHeading>
               <AccordionItemPanel>
                 <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor
-                  sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. incididunt ut
-                  labore et dolore magna aliqua.
+                  Yes. We specialize in secure cloud migration for platforms
+                  like AWS, Microsoft Azure, and Google Cloud. Our process
+                  includes assessment, planning, migration, and post-launch
+                  optimization to ensure minimal disruption and maximum
+                  scalability.
                 </p>
               </AccordionItemPanel>
             </AccordionItem>
@@ -117,17 +115,18 @@ const FAQPage = () => (
             <AccordionItem uuid="f">
               <AccordionItemHeading>
                 <AccordionItemButton>
-                  <span>Can I share resources between features?</span>
+                  <span>
+                    Why should we choose ITR Consulting over other IT providers?
+                  </span>
                 </AccordionItemButton>
               </AccordionItemHeading>
               <AccordionItemPanel>
                 <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor
-                  sit amet, consectetur adipiscing elit, sed do eiusmod tempor
-                  incididunt ut labore et dolore magna aliqua. incididunt ut
-                  labore et dolore magna aliqua.
+                  Unlike generic IT vendors, we combine technical expertise with
+                  deep industry knowledge. Our solutions are built to solve real
+                  business challenges—improving efficiency, reducing costs, and
+                  supporting growth. With ITR Consulting, you gain a long-term
+                  partner focused on your success.
                 </p>
               </AccordionItemPanel>
             </AccordionItem>
@@ -193,8 +192,8 @@ const FAQPage = () => (
 
     <Footer />
   </Layout>
-)
+);
 
-export const Head = () => <Seo title="Contact" />
+export const Head = () => <Seo title="Contact" />;
 
-export default FAQPage
+export default FAQPage;

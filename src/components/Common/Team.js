@@ -18,8 +18,7 @@ const Team = () => {
             <h2>Our Awesome Team</h2>
             <div className="bar"></div>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+             Our awesome team blends talent and technology to create solutions that inspire growth, trust, and long-term client success.
             </p>
           </div>
         </div>

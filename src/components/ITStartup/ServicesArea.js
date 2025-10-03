@@ -25,8 +25,7 @@ const ServicesArea = () => {
                 <h2>Cloud Hosting Services</h2>
                 <div className="bar"></div>
                 <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Our cloud hosting solutions deliver reliability, security, and scalability, helping businesses innovate and grow without infrastructure limits.
                 </p>
               </div>
 
@@ -134,8 +133,7 @@ const ServicesArea = () => {
                 <h2>Design & Development</h2>
                 <div className="bar"></div>
                 <p>
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  We deliver end-to-end design and development services, from responsive websites to mobile apps, e-commerce, and custom solutions.
                 </p>
               </div>
 

@@ -41,17 +41,14 @@ const MainBanner = () => {
                       data-aos-duration="1200"
                       data-aos-once="false"
                     >
-                      Secure IT Solutions For a More Secure Environment
-                    </h1>
+Secure IT Solutions For a More Secure Environment                    </h1>
                     <p
                       data-aos="fade-up"
                       data-aos-delay="200"
                       data-aos-duration="1200"
                       data-aos-once="false"
                     >
-                      Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                      sed do eiusmod tempor incididunt ut labore et dolore magna
-                      aliqua. Quis ipsum suspendisse ultrices gravida
+                      At ITR Consulting, we deliver innovative IT solutions, from custom software to app development. Our Arlington Heights team blends creativity and expertise to transform ideas into reality.
                     </p>
 
                     <Link

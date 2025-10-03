@@ -15,7 +15,7 @@ import Partner from "../components/Common/Partner"
 import BlogPost from "../components/Common/BlogPost"
 import Footer from "../components/_App/Footer"
 
-const ItStartupPage = () => (
+const IndexPage = () => (
   <Layout>
 
     <Navbar />
@@ -52,6 +52,6 @@ const ItStartupPage = () => (
  *
  * See: https://www.gatsbyjs.com/docs/reference/built-in-components/gatsby-head/
  */
-export const Head = () => <Seo title="IT Startup" />
+export const Head = () => <Seo title="Home" />
 
-export default ItStartupPage
+export default IndexPage

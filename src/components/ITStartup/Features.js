@@ -1,6 +1,6 @@
-import React from "react"
-import * as Icon from "react-feather"
-import { Link } from "gatsby"
+import React from "react";
+import * as Icon from "react-feather";
+import { Link } from "gatsby";
 
 const Features = () => {
   return (
@@ -21,12 +21,12 @@ const Features = () => {
                 </div>
 
                 <h3>
-                  <Link to="/feature-details">Zero Configuration</Link>
+                  <Link to="/feature-details">Custom Software Development</Link>
                 </h3>
 
                 <p>
-                  Lorem ipsum dolor sit amet elit, adipiscing, sed do eiusmod
-                  tempor incididunt ut labore dolore magna.
+                  Tailored software built to match your business needs, boosting
+                  efficiency, scalability, and growth.
                 </p>
               </div>
             </div>
@@ -44,12 +44,12 @@ const Features = () => {
                 </div>
 
                 <h3>
-                  <Link to="/feature-details">Code Security</Link>
+                  <Link to="/feature-details">Web Development</Link>
                 </h3>
 
                 <p>
-                  Lorem ipsum dolor sit amet elit, adipiscing, sed do eiusmod
-                  tempor incididunt ut labore dolore magna.
+                  We build responsive, modern websites using advanced
+                  technologies for seamless experiences and lasting impact.
                 </p>
               </div>
             </div>
@@ -67,12 +67,12 @@ const Features = () => {
                 </div>
 
                 <h3>
-                  <Link to="/feature-details">Team Management</Link>
+                  <Link to="/feature-details">Mobile App Development</Link>
                 </h3>
 
                 <p>
-                  Lorem ipsum dolor sit amet elit, adipiscing, sed do eiusmod
-                  tempor incididunt ut labore dolore magna.
+                  Engaging mobile apps for iOS and Android, designed to
+                  captivate users and accelerate business growth.
                 </p>
               </div>
             </div>
@@ -90,12 +90,14 @@ const Features = () => {
                 </div>
 
                 <h3>
-                  <Link to="/feature-details">Access Controlled</Link>
+                  <Link to="/feature-details">
+                    Enterprise Software Solutions
+                  </Link>
                 </h3>
 
                 <p>
-                  Lorem ipsum dolor sit amet elit, adipiscing, sed do eiusmod
-                  tempor incididunt ut labore dolore magna.
+                  Powerful enterprise systems that simplify operations, connect
+                  processes, and drive digital transformation.
                 </p>
               </div>
             </div>
@@ -103,7 +105,7 @@ const Features = () => {
         </div>
       </div>
     </>
-  )
-}
+  );
+};
 
-export default Features
+export default Features;

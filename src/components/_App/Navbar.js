@@ -1,33 +1,33 @@
-import React from "react"
-import { Link } from "gatsby"
-import * as Icon from "react-feather"
+import React from "react";
+import { Link } from "gatsby";
+import * as Icon from "react-feather";
 
-import Logo from "../../images/logo.png"
+import Logo from "../../images/logo.png";
 
 const Navbar = () => {
-  const [menu, setMenu] = React.useState(true)
+  const [menu, setMenu] = React.useState(true);
 
   const toggleNavbar = () => {
-    setMenu(!menu)
-  }
+    setMenu(!menu);
+  };
 
   React.useEffect(() => {
-    let elementId = document.getElementById("header")
+    let elementId = document.getElementById("header");
     document.addEventListener("scroll", () => {
       if (window.scrollY > 170) {
-        elementId.classList.add("is-sticky")
+        elementId.classList.add("is-sticky");
       } else {
-        elementId.classList.remove("is-sticky")
+        elementId.classList.remove("is-sticky");
       }
-    })
-  })
+    });
+  });
 
   const classOne = menu
     ? "collapse navbar-collapse"
-    : "collapse navbar-collapse show"
+    : "collapse navbar-collapse show";
   const classTwo = menu
     ? "navbar-toggler navbar-toggler-right collapsed"
-    : "navbar-toggler navbar-toggler-right"
+    : "navbar-toggler navbar-toggler-right";
 
   return (
     <header id="header" className="headroom">
@@ -35,7 +35,7 @@ const Navbar = () => {
         <div className="container">
           <nav className="navbar navbar-expand-md navbar-light">
             <Link
-              to="/it-startup"
+              to="/"
               onClick={toggleNavbar}
               className="navbar-brand"
             >
@@ -59,16 +59,17 @@ const Navbar = () => {
 
             <div className={classOne} id="navbarSupportedContent">
               <ul className="navbar-nav ms-auto">
+                {/* Home */}
                 <li className="nav-item">
                   <Link
-                    to="#" 
-                    onClick={e => e.preventDefault()}
+                    to="/"
+                    activeClassName="active"
                     className="nav-link"
                   >
-                    Home <Icon.ChevronDown />
+                    Home
                   </Link>
 
-                  <ul className="dropdown-menu">
+                  {/* <ul className="dropdown-menu">
                     <li className="nav-item">
                       <Link
                         to="/it-startup"
@@ -178,13 +179,13 @@ const Navbar = () => {
                         PC Repair
                       </Link>
                     </li>
-                  </ul>
+                  </ul> */}
                 </li>
-
+                {/* About  */}
                 <li className="nav-item">
                   <Link
                     to="#"
-                    onClick={e => e.preventDefault()}
+                    onClick={(e) => e.preventDefault()}
                     className="nav-link"
                   >
                     About <Icon.ChevronDown />
@@ -225,11 +226,229 @@ const Navbar = () => {
                     </li>
                   </ul>
                 </li>
-
+                {/* Services */}
                 <li className="nav-item">
                   <Link
                     to="#"
-                    onClick={e => e.preventDefault()}
+                    onClick={(e) => e.preventDefault()}
+                    className="nav-link"
+                  >
+                    Services <Icon.ChevronDown />
+                  </Link>
+
+                  <ul className="dropdown-menu">
+                    <li className="nav-item">
+                      <Link
+                        to="/"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Custom Application Development
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Mobile Application Development
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Web Application Development
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Web Design
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Managed IT Services
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Migrating To The AWS Cloud
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        SEO Services
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Accounting Services
+                      </Link>
+                    </li>
+                  </ul>
+                </li>
+                {/* Industries */}
+                <li className="nav-item">
+                  <Link to="/industries" className="nav-link">
+                    Industries <Icon.ChevronDown />
+                  </Link>
+
+                  <ul className="dropdown-menu">
+                    <li className="nav-item">
+                      <Link
+                        to="/financial"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Financial
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/insurance"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Insurance
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/manufacturing"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Manufacturing
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/accounting"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Accounting
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/transportation"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Transportation
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/healthcare&medical"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Healthcare & Medical
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/retail"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Retail
+                      </Link>
+                    </li>
+                  </ul>
+                </li>
+                {/* Technology Stack */}
+                <li className="nav-item">
+                  <Link
+                    to="/technology-stack"
+                    activeClassName="active"
+                    onClick={toggleNavbar}
+                    className="nav-link"
+                  >
+                    Technology Stack
+                  </Link>
+                </li>
+                {/* Our Partners */}
+                <li className="nav-item">
+                  <Link
+                    to="/our-partners"
+                    activeClassName="active"
+                    onClick={toggleNavbar}
+                    className="nav-link"
+                  >
+                    Our Partners
+                  </Link>
+                </li>
+                {/* Careers */}
+                <li className="nav-item">
+                  <Link
+                    to="/careers"
+                    activeClassName="active"
+                    onClick={toggleNavbar}
+                    className="nav-link"
+                  >
+                    Careers
+                  </Link>
+                </li>
+                {/*Pages */}
+                {/* <li className="nav-item">
+                  <Link
+                    to="#"
+                    onClick={(e) => e.preventDefault()}
                     className="nav-link"
                   >
                     Pages <Icon.ChevronDown />
@@ -239,7 +458,7 @@ const Navbar = () => {
                     <li className="nav-item">
                       <Link
                         to="#"
-                        onClick={e => e.preventDefault()}
+                        onClick={(e) => e.preventDefault()}
                         className="nav-link"
                       >
                         Features <Icon.ChevronDown />
@@ -273,7 +492,7 @@ const Navbar = () => {
                     <li className="nav-item">
                       <Link
                         to="#"
-                        onClick={e => e.preventDefault()}
+                        onClick={(e) => e.preventDefault()}
                         className="nav-link"
                       >
                         Services <Icon.ChevronDown />
@@ -362,7 +581,7 @@ const Navbar = () => {
                     <li className="nav-item">
                       <Link
                         to="#"
-                        onClick={e => e.preventDefault()}
+                        onClick={(e) => e.preventDefault()}
                         className="nav-link"
                       >
                         Projects <Icon.ChevronDown />
@@ -429,7 +648,7 @@ const Navbar = () => {
                     <li className="nav-item">
                       <Link
                         to="#"
-                        onClick={e => e.preventDefault()}
+                        onClick={(e) => e.preventDefault()}
                         className="nav-link"
                       >
                         User <Icon.ChevronDown />
@@ -504,12 +723,12 @@ const Navbar = () => {
                       </Link>
                     </li>
                   </ul>
-                </li>
+                </li> */}
 
-                <li className="nav-item">
+                {/* <li className="nav-item">
                   <Link
                     to="#"
-                    onClick={e => e.preventDefault()}
+                    onClick={(e) => e.preventDefault()}
                     className="nav-link"
                   >
                     Shop <Icon.ChevronDown />
@@ -560,12 +779,12 @@ const Navbar = () => {
                       </Link>
                     </li>
                   </ul>
-                </li>
+                </li> */}
 
-                <li className="nav-item">
+                {/* <li className="nav-item">
                   <Link
                     to="#"
-                    onClick={e => e.preventDefault()}
+                    onClick={(e) => e.preventDefault()}
                     className="nav-link"
                   >
                     Blog <Icon.ChevronDown />
@@ -649,8 +868,8 @@ const Navbar = () => {
                       </Link>
                     </li>
                   </ul>
-                </li>
-
+                </li> */}
+                {/* Contact */}
                 <li className="nav-item">
                   <Link
                     to="/contact"
@@ -665,7 +884,7 @@ const Navbar = () => {
             </div>
 
             <div className="others-option">
-              <Link to="/cart" className="cart-wrapper-btn">
+              {/* <Link to="/cart" className="cart-wrapper-btn">
                 <Icon.ShoppingCart />
                 <span>0</span>
               </Link>
@@ -676,13 +895,13 @@ const Navbar = () => {
 
               <Link to="/login" className="btn btn-primary">
                 Login
-              </Link>
+              </Link> */}
             </div>
           </nav>
         </div>
       </div>
     </header>
-  )
-}
+  );
+};
 
-export default Navbar
+export default Navbar;

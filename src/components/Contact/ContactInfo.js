@@ -14,10 +14,10 @@ const ContactInfo = () => {
                 </div>
                 <h3>Mail Here</h3>
                 <p>
-                  <a href="mailto:admin@spet.com">admin@spet.com</a>
+                  <a href="mailto:admin@spet.com">Sales@itrtechsystems.com</a>
                 </p>
                 <p>
-                  <a href="mailto:info@spet.com">info@spet.com</a>
+                  <a href="mailto:info@spet.com">Sales@itrtechsystems.com</a>
                 </p>
               </div>
             </div>
@@ -29,7 +29,8 @@ const ContactInfo = () => {
                 </div>
                 <h3>Visit Here</h3>
                 <p>
-                  27 Division St, New York, NY 10002, United States of America
+                  19 E 20th Street, Lombard,
+IL 60148, United States, Illinois
                 </p>
               </div>
             </div>
@@ -41,10 +42,10 @@ const ContactInfo = () => {
                 </div>
                 <h3>Call Here</h3>
                 <p>
-                  <a href="tel:+1234567890">+123 456 7890</a>
+                  <a href="tel:+1234567890">+1 (502) 276-5530</a>
                 </p>
                 <p>
-                  <a href="tel:+2414524526">+241 452 4526</a>
+                  <a href="tel:+1234567890">+1 (502) 276-5530</a>
                 </p>
               </div>
             </div>

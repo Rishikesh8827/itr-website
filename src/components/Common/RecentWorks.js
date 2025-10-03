@@ -24,8 +24,7 @@ const RecentWorks = () => {
             <h2>Our Recent Works</h2>
             <div className="bar"></div>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              Explore our recent projects that showcase innovation, creativity, and the impactful solutions we deliver across industries.
             </p>
           </div>
         </div>
