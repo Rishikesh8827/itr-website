@@ -1,26 +1,25 @@
-import React from "react"
-import Layout from "../components/_App/layout"
-import Seo from "../components/_App/seo"
-import Navbar from "../components/_App/Navbar"
-import Footer from "../components/_App/Footer"
-import PageBanner from "../components/Common/PageBanner"
-import { Link } from "gatsby"
+import React from "react";
+import Layout from "../components/_App/layout";
+import Seo from "../components/_App/seo";
+import Navbar from "../components/_App/Navbar";
+import Footer from "../components/_App/Footer";
+import PageBanner from "../components/Common/PageBanner";
+import { Link } from "gatsby";
 import TraceablePointer from "../components/ITStartup/TraceablePointer";
 
-
 // Service Images
-import ServiceImage1 from "../images/services-image/service-image1.png"
-import ServiceImage2 from "../images/services-image/service-image2.png"
-import ServiceImage3 from "../images/services-image/service-image3.png"
-import ServiceImage4 from "../images/services-image/service-image4.png"
-import ServiceImage5 from "../images/services-image/service-image5.png"
-import ServiceImage6 from "../images/services-image/service-image6.png"
+import ServiceImage1 from "../images/services-image/service-image1.png";
+import ServiceImage2 from "../images/services-image/service-image2.png";
+import ServiceImage3 from "../images/services-image/service-image3.png";
+import ServiceImage4 from "../images/services-image/service-image4.png";
+import ServiceImage5 from "../images/services-image/service-image5.png";
+import ServiceImage6 from "../images/services-image/service-image6.png";
 
 // Shape Images
-import Shape1 from "../images/shape1.png"
-import Shape2 from "../images/shape2.svg"
-import Shape3 from "../images/shape3.svg"
-import Shape4 from "../images/shape4.svg"
+import Shape1 from "../images/shape1.png";
+import Shape2 from "../images/shape2.svg";
+import Shape3 from "../images/shape3.svg";
+import Shape4 from "../images/shape4.svg";
 
 const ServicesPage2 = () => (
   <Layout>
@@ -35,7 +34,9 @@ const ServicesPage2 = () => (
           <h2>Industries & Domains</h2>
           <div className="bar"></div>
           <p>
-            We deliver tailored IT solutions across diverse industries, helping businesses innovate, optimize operations, and achieve sustainable growth.
+            We deliver tailored IT solutions across diverse industries, helping
+            businesses innovate, optimize operations, and achieve sustainable
+            growth.
           </p>
         </div>
 
@@ -49,7 +50,9 @@ const ServicesPage2 = () => (
                 <Link to="/financial">Financial</Link>
               </h3>
               <p>
-                We deliver secure IT solutions for financial firms, ensuring smooth digital operations, compliance, automation, and strong data protection.
+                We deliver secure IT solutions for financial firms, ensuring
+                smooth digital operations, compliance, automation, and strong
+                data protection.
               </p>
             </div>
           </div>
@@ -63,7 +66,9 @@ const ServicesPage2 = () => (
                 <Link to="/accounting">Accounting</Link>
               </h3>
               <p>
-                Our IT tools support accounting professionals with automation, reliable data management, secure systems, and improved client services.
+                Our IT tools support accounting professionals with automation,
+                reliable data management, secure systems, and improved client
+                services.
               </p>
             </div>
           </div>
@@ -77,7 +82,9 @@ const ServicesPage2 = () => (
                 <Link to="/insurance">Insurance</Link>
               </h3>
               <p>
-                We provide modern IT services for insurance firms, improving claims handling, customer experiences, security, and business performance.
+                We provide modern IT services for insurance firms, improving
+                claims handling, customer experiences, security, and business
+                performance.
               </p>
             </div>
           </div>
@@ -91,7 +98,9 @@ const ServicesPage2 = () => (
                 <Link to="/transportation">Transportation</Link>
               </h3>
               <p>
-                We enable transportation businesses with smart IT solutions that optimize logistics, improve efficiency, tracking, and overall service delivery.
+                We enable transportation businesses with smart IT solutions that
+                optimize logistics, improve efficiency, tracking, and overall
+                service delivery.
               </p>
             </div>
           </div>
@@ -105,7 +114,9 @@ const ServicesPage2 = () => (
                 <Link to="/manufacturing">Manufacturing</Link>
               </h3>
               <p>
-                We help manufacturers adopt IT-driven automation, efficient workflows, productivity tools, and advanced systems for industry growth.
+                We help manufacturers adopt IT-driven automation, efficient
+                workflows, productivity tools, and advanced systems for industry
+                growth.
               </p>
             </div>
           </div>
@@ -119,7 +130,9 @@ const ServicesPage2 = () => (
                 <Link to="/retail">Retail</Link>
               </h3>
               <p>
-                Our IT services empower retail businesses with digital platforms, efficient operations, customer engagement, and seamless business growth.
+                Our IT services empower retail businesses with digital
+                platforms, efficient operations, customer engagement, and
+                seamless business growth.
               </p>
             </div>
           </div>
@@ -133,7 +146,9 @@ const ServicesPage2 = () => (
                 <Link to="/healthcare&medical">Healthcare & Medical</Link>
               </h3>
               <p>
-                We support healthcare organizations with IT systems that improve patient care, strengthen security, and enhance operational efficiency.
+                We support healthcare organizations with IT systems that improve
+                patient care, strengthen security, and enhance operational
+                efficiency.
               </p>
             </div>
           </div>
@@ -163,8 +178,8 @@ const ServicesPage2 = () => (
 
     <Footer />
   </Layout>
-)
+);
 
-export const Head = () => <Seo title="Services" />
+export const Head = () => <Seo title="Industries" />;
 
-export default ServicesPage2
+export default ServicesPage2;

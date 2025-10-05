@@ -14,7 +14,7 @@ const Financial = () => (
     <TraceablePointer />
     <PageBanner pageTitle="Financial" />
 
-    <div className="services-details-area ptb-80">
+    <div className="services-details-area ptb-40">
       <div className="container">
         {/* Intro Section */}
         <div className="row align-items-center">
@@ -33,7 +33,9 @@ const Financial = () => (
                 goal is to help financial organizations improve efficiency,
                 strengthen security, and maintain regulatory compliance while
                 building a strong foundation for long-term performance and
-                growth.
+                growth. With our expertise, your financial enterprise can
+                leverage technology as a true competitive advantage in today’s
+                evolving digital landscape.
               </p>
             </div>
           </div>

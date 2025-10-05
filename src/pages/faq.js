@@ -194,6 +194,6 @@ const FAQPage = () => (
   </Layout>
 );
 
-export const Head = () => <Seo title="Contact" />;
+export const Head = () => <Seo title="FAQ" />;
 
 export default FAQPage;

@@ -15,6 +15,7 @@ import AgencyUser3 from "../../images/agency-image/agency-user3.png"
 import AgencyUser4 from "../../images/agency-image/agency-user4.png"
 import AgencyUser5 from "../../images/agency-image/agency-user5.png"
 import AgencyUser6 from "../../images/agency-image/agency-user6.png"
+import semregistration from "../../images/sem-registration.png"
 
 const FeedbackStyleThree = () => {
   return (
@@ -22,16 +23,18 @@ const FeedbackStyleThree = () => {
       <div className="ml-feedback-area ptb-80">
         <div className="container">
           <div className="section-title st-fs-28">
-            <span className="sub-title">Testimonials</span>
-            <h2>Our Clients Feedback</h2>
+            {/* <span className="sub-title">Testimonials</span> */}
+            <h2>SAM registration</h2>
             <div className="bar"></div>
             <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+             Our active SAM registration reinforces our credibility in the federal marketplace,
+              proving that we meet rigorous government standards for security, transparency, 
+              and operational integrity. It’s a clear signal to agencies and prime contractors that we’re not just qualified—we’re ready to deliver dependable, 
+             compliant IT solutions on projects where trust is non-negotiable.
             </p>
           </div>
 
-          <Swiper
+          {/* <Swiper
             slidesPerView={1}
             pagination={{
               clickable: true,
@@ -121,7 +124,17 @@ const FeedbackStyleThree = () => {
                 </div>
               </div>
             </SwiperSlide>
-          </Swiper>
+          </Swiper> */}
+<div className="sam-image text-center mt-4">
+  <img 
+    src={semregistration} 
+    alt="SAM Registration" 
+    className="img-fluid" 
+    style={{ width: "200px", height: "auto" }} 
+  />
+</div>
+
+
 
           {/* Shape Images */}
           <div className="user-shape1">

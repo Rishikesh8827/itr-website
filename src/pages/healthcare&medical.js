@@ -14,7 +14,7 @@ const HealthcareAndMedical = () => (
     <TraceablePointer />
     <PageBanner pageTitle="Healthcare & Medical" />
 
-    <div className="services-details-area ptb-80">
+    <div className="services-details-area ptb-40">
       <div className="container">
         {/* Intro Section */}
         <div className="row align-items-center">
@@ -170,6 +170,6 @@ const HealthcareAndMedical = () => (
   </Layout>
 );
 
-export const Head = () => <Seo title="Healthcare & Medical IT Solutions" />;
+export const Head = () => <Seo title="Healthcare & Medical" />;
 
 export default HealthcareAndMedical;

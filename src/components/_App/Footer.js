@@ -6,12 +6,13 @@ import Logo from "../../images/logo.png";
 import MapImg from "../../images/map.png";
 import Shape1 from "../../images/shape1.png";
 import Shape2 from "../../images/shape2.svg";
+import semregistration from "../../images/sem-registration.png";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
   return (
     <>
-      <footer className="footer-area bg-f7fafd">
+      <footer className="footer-area bg-f7fafd  position-relative">
         <div className="container">
           <div className="row justify-content-center">
             <div
@@ -23,7 +24,7 @@ const Footer = () => {
             >
               <div className="single-footer-widget">
                 <div className="logo">
-                  <Link to="/it-startup">
+                  <Link to="/">
                     <img src={Logo} alt="logo" />
                   </Link>
                 </div>
@@ -47,13 +48,13 @@ const Footer = () => {
                 <h3>Company</h3>
                 <ul className="list">
                   <li>
-                    <Link to="/about-1">About Us</Link>
+                    <Link to="/about">About Us</Link>
                   </li>
                   <li>
-                    <Link to="/services-1">Services</Link>
+                    <Link to="/services">Services</Link>
                   </li>
                   <li>
-                    <Link to="/features">Features</Link>
+                    <Link to="/services">Features</Link>
                   </li>
                   <li>
                     <Link to="/privacy-policy">Privacy Policy</Link>
@@ -81,7 +82,7 @@ const Footer = () => {
                   <li>
                     <Link to="/faq">FAQ's</Link>
                   </li>
-                  
+
                   <li>
                     <Link to="/term-condition">Terms & Condition</Link>
                   </li>
@@ -108,11 +109,13 @@ const Footer = () => {
                 <ul className="footer-contact-info">
                   <li>
                     <Icon.MapPin />
-                    19 E 20th Street, Lombard, <br /> IL 60148, United States, Illinois
+                    19 E 20th Street, Lombard, <br /> IL 60148, United States,
+                    Illinois
                   </li>
                   <li>
                     <Icon.Mail />
-                    Email: <a href="mailto:spet@gmail.com">Sales@itrtechsystems.com</a>
+                    Email:{" "}
+                    <a href="mailto:spet@gmail.com">Sales@itrtechsystems.com</a>
                   </li>
                   <li>
                     <Icon.PhoneCall />
@@ -168,14 +171,11 @@ const Footer = () => {
             <div className="col-lg-12 col-md-12">
               <div className="copyright-area">
                 <p>
-                  Copyright &copy; {currentYear} All Rights Reserved | Designed and Maintained by {" "}
-                  <a
-                    href="/"
-                    target="_blank"
-                    rel="noreferrer"
-                  >
+                  Copyright &copy; {currentYear} All Rights Reserved | Designed
+                  and Maintained by{" "}
+                  <Link href="/" target="_blank" rel="noreferrer">
                     ITR Consulting
-                  </a>
+                  </Link>
                 </p>
               </div>
             </div>
@@ -183,6 +183,22 @@ const Footer = () => {
         </div>
 
         <img src={MapImg} className="map" alt="map" />
+
+        <div
+          className="position-absolute end-0 p-4"
+          data-aos="fade-in"
+          data-aos-delay="300"
+          data-aos-duration="1200"
+          data-aos-once="false"
+          style={{ bottom: "80px" }}
+        >
+          <img
+            src={semregistration}
+            alt="SAM Registration"
+            className="img-fluid rounded shadow-sm"
+            style={{ width: "120px", opacity: "0.9" }}
+          />
+        </div>
 
         {/* Shape Images */}
         <div className="shape1">

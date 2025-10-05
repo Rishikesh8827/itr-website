@@ -9,16 +9,16 @@
  */
 module.exports = {
   siteMetadata: {
-    title: `Spet - Gatsby React Technology & IT Business Company Template`,
-    description: `Gatsby React Technology & IT Business Company Template`,
+    title: `ITR Consulting - Technology & IT Solutions Company`,
+    description: `ITR Consulting provides modern IT solutions and consulting services, empowering businesses with secure, scalable, and innovative digital strategies.`,
     author: `@envytheme`,
     siteUrl: `https://spet-gatsby.envytheme.com`,
   },
   plugins: [
     `gatsby-plugin-image`,
     "gatsby-transformer-remark",
-		"gatsby-plugin-sharp",
-		"gatsby-transformer-sharp",
+    "gatsby-plugin-sharp",
+    "gatsby-transformer-sharp",
     {
       resolve: `gatsby-source-filesystem`,
       options: {
@@ -41,4 +41,4 @@ module.exports = {
       },
     },
   ],
-}
+};

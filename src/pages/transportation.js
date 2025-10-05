@@ -14,7 +14,7 @@ const Transportation = () => (
     <TraceablePointer />
     <PageBanner pageTitle="Transportation" />
 
-    <div className="services-details-area ptb-80">
+    <div className="services-details-area ptb-40">
       <div className="container">
         {/* Intro Section */}
         <div className="row align-items-center">
@@ -145,11 +145,9 @@ const Transportation = () => (
                 Choose our logistics IT support in Arlington Heights for
                 transportation IT services built around your business. Whether
                 you need logistics IT support, route optimization technology, or
-                secure cloud solutions, our experts are ready to help.
-             
-                Book your free consultation today and discover how ITR
-                Consulting can drive operational excellence across your
-                transportation network.
+                secure cloud solutions, our experts are ready to help. Book your
+                free consultation today and discover how ITR Consulting can
+                drive operational excellence across your transportation network.
               </p>
             </div>
           </div>
@@ -161,6 +159,6 @@ const Transportation = () => (
   </Layout>
 );
 
-export const Head = () => <Seo title="Transportation IT Solutions" />;
+export const Head = () => <Seo title="Transportation" />;
 
 export default Transportation;

@@ -20,9 +20,8 @@ import TraceablePointer from "../components/ITStartup/TraceablePointer";
 
 const ItStartupPage = () => (
   <Layout>
-
     <TraceablePointer />
-    
+
     <Navbar />
 
     <MainBanner />
@@ -60,6 +59,6 @@ const ItStartupPage = () => (
  *
  * See: https://www.gatsbyjs.com/docs/reference/built-in-components/gatsby-head/
  */
-export const Head = () => <Seo title="IT Startup" />;
+export const Head = () => <Seo title="Home" />;
 
 export default ItStartupPage;

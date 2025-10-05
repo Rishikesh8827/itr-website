@@ -14,7 +14,7 @@ const Manufacturing = () => (
     <TraceablePointer />
     <PageBanner pageTitle="Manufacturing" />
 
-    <div className="services-details-area ptb-80">
+    <div className="services-details-area ptb-40">
       <div className="container">
         {/* Intro Section */}
         <div className="row align-items-center">
@@ -175,6 +175,6 @@ const Manufacturing = () => (
   </Layout>
 );
 
-export const Head = () => <Seo title="Manufacturing IT Solutions" />;
+export const Head = () => <Seo title="Manufacturing" />;
 
 export default Manufacturing;

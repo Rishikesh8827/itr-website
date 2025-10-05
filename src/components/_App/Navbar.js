@@ -184,14 +184,14 @@ const Navbar = () => {
                 {/* About  */}
                 <li className="nav-item">
                   <Link
-                    to="#"
-                    onClick={(e) => e.preventDefault()}
+                    to="/about"
+                    activeClassName="active"
                     className="nav-link"
                   >
-                    About <Icon.ChevronDown />
+                    About 
                   </Link>
 
-                  <ul className="dropdown-menu">
+                  {/* <ul className="dropdown-menu">
                     <li className="nav-item">
                       <Link
                         to="/about-1"
@@ -224,13 +224,13 @@ const Navbar = () => {
                         About Style 3
                       </Link>
                     </li>
-                  </ul>
+                  </ul> */}
                 </li>
                 {/* Services */}
                 <li className="nav-item">
                   <Link
-                    to="#"
-                    onClick={(e) => e.preventDefault()}
+                    to="/services"
+                    activeClassName="active"
                     className="nav-link"
                   >
                     Services <Icon.ChevronDown />
@@ -239,40 +239,51 @@ const Navbar = () => {
                   <ul className="dropdown-menu">
                     <li className="nav-item">
                       <Link
-                        to="/"
+                        to="/service-software"
                         activeClassName="active"
                         onClick={toggleNavbar}
                         className="nav-link"
                       >
-                        Custom Application Development
+                        Software Development
                       </Link>
                     </li>
 
                     <li className="nav-item">
                       <Link
-                        to="/"
+                        to="/service-mobile"
                         activeClassName="active"
                         onClick={toggleNavbar}
                         className="nav-link"
                       >
-                        Mobile Application Development
+                        Mobile Application
                       </Link>
                     </li>
 
                     <li className="nav-item">
                       <Link
-                        to="/"
+                        to="/service-webApplications"
                         activeClassName="active"
                         onClick={toggleNavbar}
                         className="nav-link"
                       >
-                        Web Application Development
+                        Web Applications
                       </Link>
                     </li>
 
                     <li className="nav-item">
                       <Link
-                        to="/"
+                        to="/service-migrationAWS"
+                        activeClassName="active"
+                        onClick={toggleNavbar}
+                        className="nav-link"
+                      >
+                        Migration On AWS
+                      </Link>
+                    </li>
+
+                    <li className="nav-item">
+                      <Link
+                        to="/service-web-design"
                         activeClassName="active"
                         onClick={toggleNavbar}
                         className="nav-link"
@@ -283,7 +294,7 @@ const Navbar = () => {
 
                     <li className="nav-item">
                       <Link
-                        to="/"
+                        to="/service-managed-itservice"
                         activeClassName="active"
                         onClick={toggleNavbar}
                         className="nav-link"
@@ -294,34 +305,23 @@ const Navbar = () => {
 
                     <li className="nav-item">
                       <Link
-                        to="/"
+                        to="/service-mainframe-modernization"
                         activeClassName="active"
                         onClick={toggleNavbar}
                         className="nav-link"
                       >
-                        Migrating To The AWS Cloud
+                        Mainframe Modernization
                       </Link>
                     </li>
 
                     <li className="nav-item">
                       <Link
-                        to="/"
+                        to="/service-seoservices"
                         activeClassName="active"
                         onClick={toggleNavbar}
                         className="nav-link"
                       >
                         SEO Services
-                      </Link>
-                    </li>
-
-                    <li className="nav-item">
-                      <Link
-                        to="/"
-                        activeClassName="active"
-                        onClick={toggleNavbar}
-                        className="nav-link"
-                      >
-                        Accounting Services
                       </Link>
                     </li>
                   </ul>
