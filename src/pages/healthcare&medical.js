@@ -5,6 +5,7 @@ import Navbar from "../components/_App/Navbar";
 import Footer from "../components/_App/Footer";
 import PageBanner from "../components/Common/PageBanner";
 import TraceablePointer from "../components/ITStartup/TraceablePointer";
+import healthcareImg from "../images/healthcare.gif"
 
 import ServicesDetails1 from "../images/services-details-image/services-details1.png";
 
@@ -42,7 +43,7 @@ const HealthcareAndMedical = () => (
           </div>
           <div className="col-lg-6 services-details-image">
             <img
-              src={ServicesDetails1}
+              src={healthcareImg}
               className="animate__animated animate__fadeInUp"
               alt="Healthcare IT Services"
             />
@@ -148,7 +149,7 @@ const HealthcareAndMedical = () => (
         </div>
 
         {/* Closing */}
-        <div className="row">
+        <div className="row mb-5">
           <div className="col-lg-12 services-details">
             <div className="services-details-desc">
               <h3>Ready to Innovate Your Healthcare IT?</h3>

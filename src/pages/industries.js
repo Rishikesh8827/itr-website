@@ -6,6 +6,12 @@ import Footer from "../components/_App/Footer";
 import PageBanner from "../components/Common/PageBanner";
 import { Link } from "gatsby";
 import TraceablePointer from "../components/ITStartup/TraceablePointer";
+import RetailImg from "../images/retailcardimg.png";
+import manufacturingImg from "../images/manufacturingcardimg.jpg";
+import insuranceImg from "../images/insurancecardimg.jpg";
+
+import transportationImg from "../images/transportationcardimg.jpg";
+
 
 // Service Images
 import ServiceImage1 from "../images/services-image/service-image1.png";
@@ -76,7 +82,7 @@ const ServicesPage2 = () => (
           <div className="col-lg-4 col-sm-6">
             <div className="single-ml-services-box">
               <div className="image">
-                <img src={ServiceImage3} alt="Service" />
+                <img src={insuranceImg} alt="Service" />
               </div>
               <h3>
                 <Link to="/insurance">Insurance</Link>
@@ -92,7 +98,7 @@ const ServicesPage2 = () => (
           <div className="col-lg-4 col-sm-6">
             <div className="single-ml-services-box">
               <div className="image">
-                <img src={ServiceImage4} alt="Service" />
+                <img src={transportationImg} alt="Service" />
               </div>
               <h3>
                 <Link to="/transportation">Transportation</Link>
@@ -108,7 +114,7 @@ const ServicesPage2 = () => (
           <div className="col-lg-4 col-sm-6">
             <div className="single-ml-services-box">
               <div className="image">
-                <img src={ServiceImage5} alt="Service" />
+                <img src={manufacturingImg} alt="Service" />
               </div>
               <h3>
                 <Link to="/manufacturing">Manufacturing</Link>
@@ -124,7 +130,7 @@ const ServicesPage2 = () => (
           <div className="col-lg-4 col-sm-6">
             <div className="single-ml-services-box">
               <div className="image">
-                <img src={ServiceImage6} alt="Service" />
+                <img src={RetailImg} alt="Service" />
               </div>
               <h3>
                 <Link to="/retail">Retail</Link>
@@ -140,7 +146,7 @@ const ServicesPage2 = () => (
           <div className="col-lg-4 col-sm-6">
             <div className="single-ml-services-box">
               <div className="image">
-                <img src={ServiceImage6} alt="Service" />
+                <img src={ServiceImage3} alt="Service" />
               </div>
               <h3>
                 <Link to="/healthcare&medical">Healthcare & Medical</Link>

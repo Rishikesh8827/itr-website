@@ -6,6 +6,8 @@ import Footer from "../components/_App/Footer";
 import PageBanner from "../components/Common/PageBanner";
 import TraceablePointer from "../components/ITStartup/TraceablePointer";
 
+import AccountingImg from "../images/accounting.gif"
+
 import ServicesDetails1 from "../images/services-details-image/services-details1.png";
 
 const Accounting = () => (
@@ -43,7 +45,7 @@ const Accounting = () => (
           </div>
           <div className="col-lg-6 services-details-image">
             <img
-              src={ServicesDetails1}
+              src={AccountingImg}
               className="animate__animated animate__fadeInUp"
               alt="Accounting IT Services"
             />
@@ -169,7 +171,7 @@ const Accounting = () => (
         </div>
 
         {/* Closing Section */}
-        <div className="row">
+        <div className="row mb-5">
           <div className="col-lg-12 services-details">
             <div className="services-details-desc">
               <h3>Partner With ITR Consulting</h3>

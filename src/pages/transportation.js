@@ -5,7 +5,7 @@ import Navbar from "../components/_App/Navbar";
 import Footer from "../components/_App/Footer";
 import PageBanner from "../components/Common/PageBanner";
 import TraceablePointer from "../components/ITStartup/TraceablePointer";
-
+import TransportationImg from "../images/transportation.gif"
 import ServicesDetails1 from "../images/services-details-image/services-details1.png";
 
 const Transportation = () => (
@@ -40,7 +40,7 @@ const Transportation = () => (
           </div>
           <div className="col-lg-6 services-details-image">
             <img
-              src={ServicesDetails1}
+              src={TransportationImg}
               className="animate__animated animate__fadeInUp"
               alt="Transportation IT Services"
             />
@@ -137,7 +137,7 @@ const Transportation = () => (
         </div>
 
         {/* Closing Section */}
-        <div className="row">
+        <div className="row mb-5">
           <div className="col-lg-12 services-details">
             <div className="services-details-desc">
               <h3>Let’s Build Your IT Infrastructure for the Road Ahead</h3>

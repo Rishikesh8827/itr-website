@@ -5,6 +5,8 @@ import Navbar from "../components/_App/Navbar";
 import Footer from "../components/_App/Footer";
 import PageBanner from "../components/Common/PageBanner";
 import TraceablePointer from "../components/ITStartup/TraceablePointer";
+import retailImg from "../images/retail.gif"
+
 
 import ServicesDetails1 from "../images/services-details-image/services-details1.png";
 
@@ -43,7 +45,7 @@ const Retail = () => (
           </div>
           <div className="col-lg-6 services-details-image">
             <img
-              src={ServicesDetails1}
+              src={retailImg}
               className="animate__animated animate__fadeInUp"
               alt="Retail IT Services"
             />
@@ -131,7 +133,7 @@ const Retail = () => (
         </div>
 
         {/* Closing Section */}
-        <div className="row">
+        <div className="row mb-5">
           <div className="col-lg-12 services-details">
             <div className="services-details-desc">
               <h3>Let’s Modernize Your Retail Operations</h3>

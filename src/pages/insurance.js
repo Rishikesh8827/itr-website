@@ -5,7 +5,7 @@ import Navbar from "../components/_App/Navbar";
 import Footer from "../components/_App/Footer";
 import PageBanner from "../components/Common/PageBanner";
 import TraceablePointer from "../components/ITStartup/TraceablePointer";
-
+import insuranceImg from "../images/insurance.gif"
 import ServicesDetails1 from "../images/services-details-image/services-details1.png";
 
 const Insurance = () => (
@@ -40,7 +40,7 @@ const Insurance = () => (
           </div>
           <div className="col-lg-6 services-details-image">
             <img
-              src={ServicesDetails1}
+              src={insuranceImg}
               className="animate__animated animate__fadeInUp"
               alt="Insurance IT Services"
             />
@@ -176,7 +176,7 @@ const Insurance = () => (
         </div>
 
         {/* Closing Section */}
-        <div className="row">
+        <div className="row mb-5">
           <div className="col-lg-12 services-details">
             <div className="services-details-desc">
               <h3>Work With ITR Consulting</h3>
